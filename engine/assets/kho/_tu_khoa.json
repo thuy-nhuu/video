@@ -3609,5 +3609,13 @@
    "bàn"
   ],
   "may_ve": 1
+ },
+ "ve_coc_nuoc_dia_do_an": {
+  "ten": "cốc nước và đĩa đồ ăn",
+  "tu_khoa": [
+   "cốc nước",
+   "đĩa đồ ăn"
+  ],
+  "may_ve": 1
  }
 }
