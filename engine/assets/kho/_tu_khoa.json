@@ -3625,5 +3625,12 @@
    "gậy"
   ],
   "may_ve": 1
+ },
+ "ve_canh_bep_nha_hang": {
+  "ten": "Bếp nhà hàng",
+  "tu_khoa": [
+   "bếp nhà hàng"
+  ],
+  "may_ve": 1
  }
 }
