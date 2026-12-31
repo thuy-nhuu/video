@@ -3601,5 +3601,13 @@
    "gội đầu"
   ],
   "may_ve": 1
+ },
+ "ve_doi_dua_cai_ban": {
+  "ten": "đôi đũa và cái bàn",
+  "tu_khoa": [
+   "đũa",
+   "bàn"
+  ],
+  "may_ve": 1
  }
 }
