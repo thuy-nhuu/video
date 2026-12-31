@@ -3640,5 +3640,14 @@
    "đĩa đồ ăn"
   ],
   "may_ve": 1
+ },
+ "ve_kim_loai_eg4x_go_c3bw_nhua_ueaa": {
+  "ten": "kim loại và gỗ và nhựa",
+  "tu_khoa": [
+   "kim loại",
+   "gỗ",
+   "nhựa"
+  ],
+  "may_ve": 1
  }
 }
