@@ -3632,5 +3632,13 @@
    "bếp nhà hàng"
   ],
   "may_ve": 1
+ },
+ "ve_tay_iqh1_dia_do_an": {
+  "ten": "tay và đĩa đồ ăn",
+  "tu_khoa": [
+   "tay",
+   "đĩa đồ ăn"
+  ],
+  "may_ve": 1
  }
 }
