@@ -3617,5 +3617,13 @@
    "đĩa đồ ăn"
   ],
   "may_ve": 1
+ },
+ "ve_cai_ghe_cay_gay": {
+  "ten": "cái ghế và cây gậy",
+  "tu_khoa": [
+   "ghế",
+   "gậy"
+  ],
+  "may_ve": 1
  }
 }
