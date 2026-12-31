@@ -3656,5 +3656,12 @@
    "thép"
   ],
   "may_ve": 1
+ },
+ "ve_may_x_quang_qbpa": {
+  "ten": "máy x-quang",
+  "tu_khoa": [
+   "máy x-quang"
+  ],
+  "may_ve": 1
  }
 }
